@@ -1,0 +1,127 @@
+{
+ "source": "World Bank, World Development Indicators (via github.com/datasets/world-development-indicators)",
+ "licence": "CC BY 4.0",
+ "snapshot": "2026-12-08",
+ "indicators": [
+  {
+   "code": "sp.pop.totl",
+   "category": "population"
+  },
+  {
+   "code": "sp.pop.grow",
+   "category": "population"
+  },
+  {
+   "code": "en.pop.dnst",
+   "category": "population"
+  },
+  {
+   "code": "sp.urb.totl.in.zs",
+   "category": "population"
+  },
+  {
+   "code": "sm.pop.netm",
+   "category": "population"
+  },
+  {
+   "code": "sp.pop.totl.fe.zs",
+   "category": "age_sex"
+  },
+  {
+   "code": "sp.pop.0014.to.zs",
+   "category": "age_sex"
+  },
+  {
+   "code": "sp.pop.1564.to.zs",
+   "category": "age_sex"
+  },
+  {
+   "code": "sp.pop.65up.to.zs",
+   "category": "age_sex"
+  },
+  {
+   "code": "sp.pop.dpnd",
+   "category": "age_sex"
+  },
+  {
+   "code": "sp.dyn.le00.in",
+   "category": "health"
+  },
+  {
+   "code": "sp.dyn.le00.fe.in",
+   "category": "health"
+  },
+  {
+   "code": "sp.dyn.le00.ma.in",
+   "category": "health"
+  },
+  {
+   "code": "sp.dyn.tfrt.in",
+   "category": "health"
+  },
+  {
+   "code": "sp.dyn.cbrt.in",
+   "category": "health"
+  },
+  {
+   "code": "sp.dyn.cdrt.in",
+   "category": "health"
+  },
+  {
+   "code": "sp.dyn.imrt.in",
+   "category": "health"
+  },
+  {
+   "code": "sh.dyn.mort",
+   "category": "health"
+  },
+  {
+   "code": "sh.sta.mmrt",
+   "category": "health"
+  },
+  {
+   "code": "se.adt.litr.zs",
+   "category": "education"
+  },
+  {
+   "code": "se.adt.litr.fe.zs",
+   "category": "education"
+  },
+  {
+   "code": "se.adt.litr.ma.zs",
+   "category": "education"
+  },
+  {
+   "code": "se.sec.enrr",
+   "category": "education"
+  },
+  {
+   "code": "sl.tlf.cact.fe.zs",
+   "category": "work_income"
+  },
+  {
+   "code": "sl.tlf.cact.ma.zs",
+   "category": "work_income"
+  },
+  {
+   "code": "sl.uem.totl.zs",
+   "category": "work_income"
+  },
+  {
+   "code": "ny.gdp.pcap.cd",
+   "category": "work_income"
+  },
+  {
+   "code": "ny.gnp.pcap.pp.cd",
+   "category": "work_income"
+  },
+  {
+   "code": "si.pov.gini",
+   "category": "work_income"
+  },
+  {
+   "code": "eg.elc.accs.zs",
+   "category": "living"
+  }
+ ]
+}

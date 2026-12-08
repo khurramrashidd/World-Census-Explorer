@@ -1,0 +1,12 @@
+{
+  "name": "World Census Explorer (Python 3.12)",
+  "image": "mcr.microsoft.com/devcontainers/python:1-3.12-bookworm",
+  "customizations": {
+    "codespaces": { "openFiles": ["README.md", "census_data_app.py"] },
+    "vscode": { "extensions": ["ms-python.python", "ms-python.vscode-pylance"] }
+  },
+  "updateContentCommand": "[ -f requirements.txt ] && pip3 install --user -r requirements.txt; echo '✅ Packages installed'",
+  "postAttachCommand": { "server": "streamlit run census_data_app.py --server.enableCORS false --server.enableXsrfProtection false" },
+  "portsAttributes": { "8501": { "label": "World Census Explorer", "onAutoForward": "openPreview" } },
+  "forwardPorts": [8501]
+}
