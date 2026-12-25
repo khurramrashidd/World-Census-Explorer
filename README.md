@@ -107,3 +107,8 @@ Jammu & Kashmir, Ladakh and Arunachal Pradesh).
 [ibtidaatech@gmail.com](mailto:ibtidaatech@gmail.com) · [ibtidaatech.com](https://ibtidaatech.com)
 
 📘 This project began during my learning journey at **WhiteHat Jr** and has been rebuilt under Ibtidaa Tech.
+
+## Licence
+
+© 2026 Ibtidaa Tech. All rights reserved. The code is here to read. To use, copy or change it, ask ibtidaatech@gmail.com
+first. Parts made by others keep their own licences. See [LICENSE](LICENSE).
